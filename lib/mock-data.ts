@@ -43,7 +43,7 @@ export const tracks = [
   {
     name: "Hydrogen v2",
     status: "Design source",
-    note: "Minimal Manila Penography visual system to borrow from.",
+    note: "Minimal visual system from The Manila Penography to borrow from.",
   },
 ];
 

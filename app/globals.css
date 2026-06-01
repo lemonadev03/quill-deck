@@ -239,6 +239,10 @@ img {
   padding: 72px 80px 84px;
 }
 
+.cover-slide {
+  grid-template-columns: minmax(0, 760px);
+}
+
 .cover-copy,
 .closing-content {
   align-self: center;
@@ -353,6 +357,154 @@ img {
   color: rgb(255 255 255 / 0.74);
   font-size: 16px;
   line-height: 1.45;
+}
+
+/* Slide 8 (Meet Quill): product screenshot panel */
+.quill-showcase {
+  background: var(--snow);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-height: 0;
+  padding: 16px;
+}
+
+.quill-brand {
+  align-items: center;
+  display: flex;
+  gap: 10px;
+}
+
+.quill-brand img {
+  border-radius: 8px;
+  display: block;
+  flex: 0 0 auto;
+  height: 34px;
+  width: 34px;
+}
+
+.quill-brand strong {
+  color: var(--ink);
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.quill-brand span {
+  color: var(--ink-muted);
+  display: block;
+  font-size: 12px;
+}
+
+.quill-shot {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  height: 250px;
+  overflow: hidden;
+}
+
+.quill-shot img {
+  display: block;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  width: 100%;
+}
+
+.quill-cta {
+  align-items: center;
+  border-top: 1px solid var(--line);
+  display: flex;
+  gap: 14px;
+  margin-top: auto;
+  padding-top: 12px;
+}
+
+.quill-cta .quill-qr {
+  display: block;
+  flex: 0 0 auto;
+  height: 60px;
+  width: 60px;
+}
+
+.quill-cta .cta-label {
+  color: var(--tan);
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  margin-bottom: 3px;
+  text-transform: uppercase;
+}
+
+.quill-cta .cta-link {
+  color: var(--ink);
+  font-size: 17px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* Slide 1 only: tighter spacing so the three cards clear the top/bottom borders */
+.intro-tight .large-statement {
+  min-height: 0;
+  padding: 26px;
+}
+
+.intro-tight .proof-list > div {
+  padding: 14px 18px;
+}
+
+.intro-tight .proof-list span {
+  font-size: 26px;
+  margin-bottom: 8px;
+}
+
+.intro-tight .proof-list strong {
+  margin-bottom: 6px;
+}
+
+.intro-tight .contact-row {
+  margin-top: 16px;
+  padding-top: 14px;
+}
+
+.contact-row {
+  align-items: center;
+  border-top: 1px solid rgb(255 255 255 / 0.14);
+  display: flex;
+  gap: 16px;
+  margin-top: 22px;
+  padding-top: 20px;
+}
+
+.contact-qr {
+  background: var(--snow);
+  border-radius: 6px;
+  display: block;
+  flex: 0 0 auto;
+  height: 76px;
+  padding: 6px;
+  width: 76px;
+}
+
+.contact-label {
+  color: var(--tan-soft);
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+}
+
+.contact-link {
+  color: var(--snow);
+  font-size: 19px;
+  font-weight: 500;
+  text-decoration: none;
 }
 
 .proof-list,
@@ -1200,6 +1352,16 @@ img {
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
+}
+
+.closing-content p.closing-thanks {
+  color: var(--ink);
+  font-size: 40px;
+  font-weight: 300;
+  letter-spacing: 0;
+  line-height: 1;
+  margin-bottom: 16px;
+  text-transform: none;
 }
 
 .slide-counter,

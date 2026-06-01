@@ -4,7 +4,7 @@ export default function Slide04() {
   return (
     <SlideShell
       title="There are two problems to solve"
-      actionTitle="The first problem was that the site was hard to change. The second is that the back office still lives in a spreadsheet."
+      actionTitle="These are the gaps worth closing now — the day-to-day friction slowing the team down, while the brand itself is already working."
       num={3}
       source="Open loop"
     >

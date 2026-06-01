@@ -10,7 +10,8 @@ export default function Closing() {
           <li>We push the Shopify storefront live when the team is comfortable.</li>
           <li>We use Quill as the basis for a short discovery phase.</li>
         </ul>
-        <p>Bscale Labs x Manila Penography</p>
+        <p className="closing-thanks">Thank you.</p>
+        <p>Bscale Labs x The Manila Penography</p>
       </div>
     </div>
   );

@@ -4,7 +4,7 @@ export default function Slide11() {
   return (
     <SlideShell
       title="Quill is how we start the next conversation"
-      actionTitle="We are not asking you to approve a full product today. We are using Quill to make the discovery discussion specific."
+      actionTitle="Quill gives us a concrete starting point, so the software we build next is shaped around exactly how your team works."
       num={7}
       source="Pivot"
     >

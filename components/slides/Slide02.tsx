@@ -1,3 +1,4 @@
+import Image from "next/image";
 import SlideShell from "@/components/SlideShell";
 
 export default function Slide02() {
@@ -8,30 +9,57 @@ export default function Slide02() {
       num={1}
       source="Frame"
     >
-      <div className="statement-layout">
+      <div className="statement-layout intro-tight">
         <div className="large-statement">
-          <span className="eyebrow">For the new faces</span>
-          <h2>We build the software around how the team already works.</h2>
+          <span className="eyebrow">What Bscale does</span>
+          <h2>Custom software, plus the team that keeps it running.</h2>
           <p>
-            The goal is not to add another system. The goal is to remove the
-            workarounds that slow everyone down.
+            We build systems shaped around how your business actually runs —
+            connecting the storefront, customer apps, and staff workflows, with
+            automation and AI where it earns its place. Then we stay on as your
+            tech team: a named account manager and an SLA, not a project you are
+            left to maintain.
           </p>
+          <div className="contact-row">
+            <Image
+              src="/images/bscalelabs-qr.svg"
+              alt="QR code to bscalelabs.com"
+              width={76}
+              height={76}
+              className="contact-qr"
+            />
+            <div>
+              <span className="contact-label">See our work</span>
+              <a className="contact-link" href="https://www.bscalelabs.com/">
+                bscalelabs.com
+              </a>
+            </div>
+          </div>
         </div>
         <div className="proof-list">
           <div>
             <span>01</span>
-            <strong>Storefronts</strong>
-            <p>The team should be able to update the site without waiting on code.</p>
+            <strong>Storefront &amp; launches</strong>
+            <p>
+              Update the store and put new products live yourself, without
+              waiting on a developer.
+            </p>
           </div>
           <div>
             <span>02</span>
-            <strong>Back office</strong>
-            <p>The daily operating view should be easier than searching a sheet.</p>
+            <strong>Payment plans &amp; back office</strong>
+            <p>
+              A built-in way to handle layaway and installments alongside stock
+              and orders, in one operating view.
+            </p>
           </div>
           <div>
             <span>03</span>
-            <strong>Automation</strong>
-            <p>Automation only belongs where it clearly saves time.</p>
+            <strong>Customer experience &amp; automation</strong>
+            <p>
+              Keep customers close with timely follow-ups, and automate
+              inventory updates where it clearly saves time.
+            </p>
           </div>
         </div>
       </div>

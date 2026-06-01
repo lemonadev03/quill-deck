@@ -28,7 +28,7 @@ export default function SlideShell({
       <div className="slide-body">{children}</div>
       <div className="slide-footer">
         <span>{source || "Mock data for planning"}</span>
-        <span>Manila Pen | Bscale Labs</span>
+        <span>The Manila Penography | Bscale Labs</span>
       </div>
     </div>
   );

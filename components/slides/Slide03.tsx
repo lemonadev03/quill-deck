@@ -3,7 +3,7 @@ import SlideShell from "@/components/SlideShell";
 export default function Slide03() {
   return (
     <SlideShell
-      title="Manila Penography already has the hard part"
+      title="The Manila Penography already has the hard part"
       actionTitle="People trust the taste and the curation. The systems behind the business just need to catch up."
       num={2}
       source="Frame"
@@ -22,7 +22,7 @@ export default function Slide03() {
             <strong>The audience already understands the point of view.</strong>
             <p>The store should make that point of view easier to browse.</p>
           </div>
-          <div className="insight-row muted-row">
+          <div className="insight-row">
             <strong>The gap is operational.</strong>
             <p>The site and the spreadsheet have been making the team work harder.</p>
           </div>
